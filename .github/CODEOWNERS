@@ -1,0 +1,9 @@
+# Person 1 - Data Preparation Pipeline
+/src/anomalyinsight/pipeline.py @SamyarReshkin
+
+# Person 2 - Detection Engine
+/src/anomalyinsight/detectors/ @mahdiagheli
+/src/anomalyinsight/api.py @mahdiagheli
+
+# Person 3 - Frontend
+/ui/ @Milad-Bazrafshan

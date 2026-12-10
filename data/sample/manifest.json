@@ -1,0 +1,170 @@
+{
+  "numeric_sensors.csv": {
+    "expected_kind": "numeric",
+    "roles": {
+      "features": [
+        "f1",
+        "f2",
+        "f3",
+        "f4",
+        "f5"
+      ],
+      "id_col": "id",
+      "target": "is_anomaly",
+      "target_kind": "anomaly_label",
+      "anomaly_value": 1
+    }
+  },
+  "categorical_transactions.csv": {
+    "expected_kind": "categorical",
+    "roles": {
+      "features": [
+        "city",
+        "product",
+        "payment",
+        "channel"
+      ],
+      "id_col": "tx_id",
+      "target": "is_anomaly",
+      "target_kind": "anomaly_label",
+      "anomaly_value": 1
+    }
+  },
+  "mixed_customers.xlsx": {
+    "expected_kind": "mixed",
+    "roles": {
+      "features": [
+        "age",
+        "income",
+        "city",
+        "plan",
+        "gender",
+        "calls_per_month"
+      ],
+      "id_col": "customer_id",
+      "excluded": [
+        "churn"
+      ],
+      "target": "is_anomaly",
+      "target_kind": "anomaly_label",
+      "anomaly_value": 1
+    }
+  },
+  "ts_univariate.csv": {
+    "expected_kind": "timeseries",
+    "roles": {
+      "features": [
+        "value"
+      ],
+      "timestamp": "timestamp",
+      "excluded": [
+        "anomaly_type"
+      ],
+      "target": "is_anomaly",
+      "target_kind": "anomaly_label",
+      "anomaly_value": 1
+    }
+  },
+  "ts_multivariate_devices.csv": {
+    "expected_kind": "timeseries",
+    "roles": {
+      "features": [
+        "temp",
+        "vibration",
+        "power"
+      ],
+      "timestamp": "timestamp",
+      "entity_id": "device",
+      "excluded": [
+        "anomaly_type"
+      ],
+      "target": "is_anomaly",
+      "target_kind": "anomaly_label",
+      "anomaly_value": 1
+    }
+  },
+  "_messy": {
+    "messy_persian_cp1256_semicolon.csv": {
+      "ok": true,
+      "encoding": "cp1256",
+      "delimiter": ";",
+      "n_rows": 60,
+      "n_cols": 4
+    },
+    "messy_persian_digits_utf8bom.csv": {
+      "ok": true,
+      "encoding": "utf-8-sig",
+      "delimiter": ",",
+      "n_rows": 40,
+      "n_cols": 3
+    },
+    "messy_utf16_tab.txt": {
+      "ok": true,
+      "delimiter": "\t",
+      "n_rows": 30,
+      "n_cols": 3
+    },
+    "messy_bad_lines.csv": {
+      "ok": true,
+      "n_rows": 18,
+      "n_cols": 4,
+      "skipped_bad_lines": 2
+    },
+    "messy_no_header.csv": {
+      "ok": true,
+      "header": false,
+      "n_rows": 25,
+      "n_cols": 3,
+      "columns": [
+        "col_0",
+        "col_1",
+        "col_2"
+      ]
+    },
+    "messy_duplicate_headers.csv": {
+      "ok": true,
+      "columns": [
+        "a",
+        "a.1",
+        "col_2",
+        "b"
+      ],
+      "n_rows": 3
+    },
+    "messy_sep_hint.csv": {
+      "ok": true,
+      "delimiter": ";",
+      "n_rows": 3,
+      "n_cols": 2
+    },
+    "messy_empty.csv": {
+      "ok": false,
+      "code": "EMPTY_FILE"
+    },
+    "messy_header_only.csv": {
+      "ok": false,
+      "code": "NO_DATA_ROWS"
+    },
+    "messy_whitespace.csv": {
+      "ok": false,
+      "code": "EMPTY_FILE"
+    },
+    "messy_excel_leading_blank_rows.xlsx": {
+      "ok": true,
+      "n_rows": 15,
+      "n_cols": 2,
+      "columns": [
+        "u",
+        "v"
+      ]
+    },
+    "messy_corrupt.xlsx": {
+      "ok": false,
+      "code": "CORRUPT_EXCEL"
+    },
+    "messy_unsupported.pdf": {
+      "ok": false,
+      "code": "UNSUPPORTED_FORMAT"
+    }
+  }
+}

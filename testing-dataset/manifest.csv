@@ -1,0 +1,11 @@
+algorithm,file,rows,columns,anomalies,anomaly_percent,column_types
+isolation_forest,isolation_forest.csv,1500,10,143,9.53,numeric
+lof,lof.csv,1500,10,145,9.67,numeric
+knn,knn.csv,1500,10,146,9.73,numeric
+frequency_based,frequency_based.csv,1500,10,148,9.87,categorical
+rare_combination,rare_combination.csv,1500,10,140,9.33,categorical
+categorical_knn,categorical_knn.csv,1500,10,135,9.0,categorical
+mixed_lof,mixed_lof.csv,1500,10,132,8.8,mixed
+mixed_dbscan,mixed_dbscan.csv,1500,10,149,9.93,mixed
+rolling_zscore,rolling_zscore.csv,1500,10,123,8.2,timeseries
+stl_residual,stl_residual.csv,1500,10,125,8.33,timeseries
